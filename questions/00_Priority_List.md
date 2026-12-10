@@ -73,6 +73,8 @@ Section A spreads one-mark questions across all eight units. Section B is where 
 | AlexNet, VGG, ResNet, Inception (4.3, 4.4) | y = F(x) + x; stacked 3×3 filters; 1×1 bottlenecks |
 | GANs, diffusion, CLIP, LLM post-training, RAG, quantisation, LoRA | Not in the End Sem syllabus |
 
+**Derivations.** Section B lists derivation as a format, and the portal has none. [Section_B_Derivations](practice/Section_B_Derivations.md) has 13, ordered by priority; do D1 to D5 (RNN gradients, LSTM cell state, √d_k, autoencoder loss, VAE loss) and D6 (backpropagation) first.
+
 ## 4. The first questions to do
 
 In this order. It covers every Tier 1 topic and the likely coding slots.

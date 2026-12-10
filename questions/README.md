@@ -33,6 +33,7 @@ Each question has an ID such as `5.2-Q7` (objective) or `5.2-C1` (coding); the n
 |---|---|
 | [Coding_Practice](practice/Coding_Practice.md) | 10 coding questions in the portal's fill-in style with tested solutions: self-attention, multi-head attention with a causal mask, positional encoding, transformer fine-tuning, autoencoder, LSTM, attention scores, transfer learning, plus ViT and VAE |
 | [Section_B_Numericals](practice/Section_B_Numericals.md) | 18 numerical and conceptual questions with worked solutions |
+| [Section_B_Derivations](practice/Section_B_Derivations.md) | 13 derivations with step-by-step solutions: vanishing gradients in RNNs, the LSTM cell state, the √d_k scaling, autoencoder and VAE losses, backpropagation, softmax with cross-entropy, Adam's bias correction, weight decay, He and Xavier initialisation |
 | [Section_A_Objective_Sets](practice/Section_A_Objective_Sets.md) | 4 sets of 20 in the written paper's format: MCQ, match the following, fill in the blanks, true/false |
 
 ## Related files
