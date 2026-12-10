@@ -1,0 +1,9 @@
+# Private: personal study log
+DL/Questions/
+
+# Private: raw portal dumps (contain account data and tokens) and build tooling
+_raw/
+
+.DS_Store
+__pycache__/
+.obsidian/workspace*
