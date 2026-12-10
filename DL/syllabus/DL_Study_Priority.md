@@ -2,6 +2,8 @@
 
 Built from every question on the portal: 358 question appearances (342 unique) across 36 revision quizzes, 4 contest/mid-sem papers and 21 assignment sets. Read it alongside [[DL_Topic_Map]]. Every section number (e.g. [[DL_Topic_Map#7.2 Self-Attention — Dot-Product, Scaled Attention & Positional Encoding|7.2]]) links to that sub-topic's concept list, lectures, notes and practice files.
 
+> **Update, 10 Dec 2026.** The End Sem structure and syllabus have since been published: see [[DL_EndSem_Syllabus]]. Vision Transformers and autoencoders are in the syllabus (theory questions), and the coding paper lists text representation, attention calculations, transformer fine-tuning and autoencoder losses. The up-to-date ranking, with the questions to practise for each topic, is in `../../questions/00_Priority_List.md`. Where this file disagrees with it (for example row 26 below), follow the newer list.
+
 **Assumptions**
 - You know the pre-mid-sem syllabus (Topics 1–3 and [[DL_Topic_Map#4.1 CNN Fundamentals — Filters, Stride, Padding & Feature Maps|4.1]]–[[DL_Topic_Map#4.4 ResNet, Inception & Depthwise Separable Convolutions|4.4]]) but aren't fully comfortable with it, so it gets a **focused revision pass** on the patterns that keep coming back, not a skim.
 - The End Sem is next and is 40% of the grade. Post-mid-sem topics (transfer learning, RNNs, NLP, attention, transformers) carry **more weight** there, so they come first.

@@ -7,3 +7,6 @@ _raw/
 .DS_Store
 __pycache__/
 .obsidian/workspace*
+
+# Local-only notes (private links)
+*.local.md
